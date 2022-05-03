@@ -58,7 +58,7 @@
         - [skip()](/wiki/LimitingAndSkipping#skip)
 - [Terminal Operations](/wiki/TerminalOperations)
     - [Reduction](/wiki/Reduction)
-        - [Binary Operators](/wiki/Reduction#Binary perators)
+        - [Binary Operators](/wiki/Reduction#BinaryOperators)
         - [reduce()](/wiki/Reduction#reduce)
         - [max()](/wiki/Reduction#max)
         - [min()](/wiki/Reduction#min)
