@@ -2,7 +2,7 @@
 - [Functional Programming Concepts](Functional-Programming-Concepts)
 - [Functional Programming in Java](Functional-Programming-In-Java)
     - [Functional Interface](Functional-Programming-In-Java#functional-interface)
-    - [Lambda Expression](Functional-Programming-In-Java#labda-expression)
+    - [Lambda Expression](Functional-Programming-In-Java#lambda-expression)
 - [Functional Programming in Apex](Functional-Programming-In-Apex)
     - [Functional Abstract Class](Functional-Programming-In-Apex#functional-abstract-class)
 - [Stream and Sequence](StreamAndSequence)

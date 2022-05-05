@@ -1,5 +1,3 @@
-## Functional Programming In Java
-
 ### Functional Interface
 
 Originally, the term **Functional Interface** was introduced in Java 8.
