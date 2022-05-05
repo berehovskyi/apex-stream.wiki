@@ -1,4 +1,6 @@
-### Functional Interface in Java
+## Functional Programming In Java
+
+### Functional Interface
 
 Originally, the term **Functional Interface** was introduced in Java 8.
 In a nutshell, a **Functional Interface** is an interface that contains only **one** *abstract* method:
@@ -60,4 +62,24 @@ Function<Integer, Integer> incrementAndThenTriple = increment.andThen(triple);
 incrementAndThenTriple.apply(10); // (10 + 1) * 3 = 33
 ```
 
-### Functional Abstract Class
+### Lambda Expression
+
+Java also allows instantiating an *anonymous* interface from a functional interface:
+```java
+Function<Integer, Integer> triple = new Function<Integer, Integer>() {
+    @Override
+    public Integer apply(final Integer i) {
+        return i * 3;
+    }
+};
+```
+**Lambda Expressions** is a syntactic improvement of Java 8.
+A lambda expression (or simply a **lambda**) is a concise way to express an *anonymous* interface.
+The main difference is that, unlike *lambda*, an *anonymous* interface can have a state.
+In other words, a *lambda*  is a *function* which can be created without belonging to any class.
+
+
+A functional interface can be implemented by *lambda*:
+```java
+Function<Integer, Integer> triple = i -> i * 3;
+```
