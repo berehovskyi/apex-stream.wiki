@@ -3,7 +3,7 @@
 Originally, the term **Functional Interface** was introduced in Java 8.
 In a nutshell, a **Functional Interface** is an interface that contains only **one** *abstract* method:
 ```java
-@FunctionalInterface /* Annotation is Optional */
+@FunctionalInterface /* Annotation is optional */
 interface Executable {
     void execute();
 } 
