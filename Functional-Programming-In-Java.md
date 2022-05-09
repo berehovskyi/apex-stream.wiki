@@ -49,9 +49,9 @@ So we can instantiate these 2 functions and compose a new function using `andThe
 Function<Integer, Integer> triple = new TripleInt();
 Function<Integer, Integer> increment = new IncrementInt();
 
-Function<Integer, Integer> trippleAndThenIncrement = tripple.andThen(increment);
+Function<Integer, Integer> tripleAndThenIncrement = triple.andThen(increment);
 
-trippleAndThenIncrement.apply(10); // (10 * 3) + 1 = 31
+tripleAndThenIncrement.apply(10); // (10 * 3) + 1 = 31
 ```
 The order of composition matters and is the same as the order of function calls:
 ```java
@@ -60,9 +60,9 @@ Function<Integer, Integer> incrementAndThenTriple = increment.andThen(triple);
 incrementAndThenTriple.apply(10); // (10 + 1) * 3 = 33
 ```
 
-### Lambda Expression
+### Anonymous Class
 
-Java also allows instantiating an *anonymous* interface from a functional interface:
+Java also allows instantiating an *anonymous* class from a functional interface:
 ```java
 Function<Integer, Integer> triple = new Function<Integer, Integer>() {
     @Override
@@ -71,9 +71,12 @@ Function<Integer, Integer> triple = new Function<Integer, Integer>() {
     }
 };
 ```
+
+### Lambda Expression
+
 **Lambda Expressions** is a syntactic improvement of Java 8.
-A lambda expression (or simply a **lambda**) is a concise way to express an *anonymous* interface.
-The main difference is that, unlike *lambda*, an *anonymous* interface can have a state.
+A lambda expression (or simply a **lambda**) is a concise way to express an *anonymous* class.
+The main difference is that, unlike *lambda*, an *anonymous* class can have a state.
 In other words, a *lambda*  is a *function* which can be created without belonging to any class.
 
 
@@ -81,3 +84,26 @@ A functional interface can be implemented by *lambda*:
 ```java
 Function<Integer, Integer> triple = i -> i * 3;
 ```
+
+### Method Reference
+
+**Method reference** is a compact, easy-to-read lambda expression for methods that already have a name.
+
+There are four kinds of method references:
+
+Kind | Syntax |
+|---|---|
+|Reference to a static method |	ContainingClass::staticMethodName |
+|Reference to an instance method of a particular object | containingObject::instanceMethodName |
+|Reference to an instance method of an arbitrary object of a particular type | ContainingType::methodName|
+|Reference to a constructor | ClassName::new |
+
+For instance, a sum of two integers can be expressed by lambda:
+```java
+BinaryOperator<Integer> sum = (x, y) -> x + y;
+```
+This lambda can be transformed into an easy-to-read method reference to simply refer `Integer.sum()` static method:
+```java
+BinaryOperator<Integer> sum = Integer::sum;
+```
+
