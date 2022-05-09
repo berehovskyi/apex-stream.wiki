@@ -134,7 +134,8 @@ cylinderVolumeWithRadiusOf5.apply(3); // 235.61944901923448
 
 **Function composition** is an act or mechanism to combine simple functions to build more complicated ones.
 *Default* and *static* methods of [Functional Abstract Classes](wiki/Functional-Programming-In-Apex#functional-abstract-class) 
-make function composition possible:
+make function composition possible.
+
 Assume we have two classes that extends `IntUnaryOperator`:
 ```java
 class TripleInt extends IntUnaryOperator {
